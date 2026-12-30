@@ -101,11 +101,11 @@ async def wait_bg_udp_tasks(account_id: str, timeout: Optional[float] = None):
         _account_bg_tasks.pop(acc_key, None)
 
 # ==================== 🎯 BD REGION ====================
-FORCE_REGION   = "BD"
+FORCE_REGION   = "PK"
 
 # Static BD URLs kept for reference (server_url now comes from ver.php)
-BD_LOGIN_URL   = "https://loginbp.ppmainecoonghj.com"
-BD_CLIENT_URL  = "https://clientbp.ppmainecoonghj.com"
+PK_LOGIN_URL   = "https://loginbp.ppmainecoonghj.com"
+PK_CLIENT_URL  = "https://clientbp.ppmainecoonghj.com"
 
 # Cache invalidation thresholds
 MAX_CONSECUTIVE_PARSE_FAILURES = 5.0
